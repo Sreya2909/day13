@@ -1,0 +1,17 @@
+<h2>Admin Dashboard</h2> 
+
+<p>Welcome Admin {{ user.username }}!</p> 
+
+<h3>All Customers:</h3> 
+
+<ul> 
+
+  {% for c in customers %} 
+
+    <li>{{ c.user.username }} → Balance: {{ c.balance }}</li> 
+
+  {% endfor %} 
+
+</ul> 
+
+<a href="{% url 'logout' %}">Logout</a> 
